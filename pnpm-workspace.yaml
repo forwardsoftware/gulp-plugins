@@ -8,13 +8,13 @@ catalog:
   "@babel/core": ^8.1.9
   "@babel/preset-env": ^8.1.5
   "@rollup/plugin-babel": ^7.2.1
-  "@rollup/plugin-commonjs": ^29.1.1
+  "@rollup/plugin-commonjs": ^29.1.2
   "@rollup/plugin-node-resolve": ^16.1.0
   "@rollup/plugin-strip": ^3.1.0
   "@rollup/plugin-terser": ^1.1.0
   gulp: ^5.0.0
   rimraf: ^6.1.5
-  rollup: ^4.70.2
+  rollup: ^5.0.4
 
 # Security Settings
 #  Increase security by only allowing updates that are at least 24 hours old
